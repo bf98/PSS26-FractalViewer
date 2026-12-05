@@ -1,0 +1,36 @@
+classDiagram
+  direction TB
+
+  class Visualizzazione {
+    <<interface>>
+    +getRisoluzione()
+  }
+
+  class Frattale {
+    <<interface>>
+    +valuta(PuntoComplesso) Intero
+  }
+
+  class RegioneComplessa {
+    <<interface>>
+    +getCentro() PuntoComplesso
+    +getScala() Reale
+  }
+
+  class PuntoComplesso {
+    <<interface>>
+    +getParteReale() Reale
+    +getParteImmaginaria() Reale
+  }
+
+  class PaletteCromatica {
+    <<interface>>
+    +getColore(iterazioni) Colore
+  }
+
+  Visualizzazione "1" --> "1" Frattale : rappresenta
+  Visualizzazione "1" --> "1" RegioneComplessa : osserva
+  Visualizzazione "1" --> "1" PaletteCromatica : utilizza
+
+  RegioneComplessa ..> PuntoComplesso : individua
+  Frattale ..> PuntoComplesso : valuta

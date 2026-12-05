@@ -1,0 +1,44 @@
+classDiagram
+  direction TB
+
+  namespace Avvio {
+    class FractalViewerApp
+  }
+
+  namespace View {
+    class JFXFractalAppGUI
+  }
+
+  namespace Controller {
+    class FractalController {
+      +pan(deltaX, deltaY)
+      +zoom(factor)
+      +resizeVisualization(width, height)
+      +prepareRender() Supplier
+    }
+  }
+
+  namespace Model {
+    class FractalModel {
+      +getCalculator() FractalCalculator
+      +getPalette() ColorPalette
+    }
+    class FractalRenderer {
+      +render(...) int[]
+    }
+    class ColorPalette {
+      <<interface>>
+    }
+  }
+  
+  FractalViewerApp ..> JFXFractalAppGUI : avvia
+
+  JFXFractalAppGUI --> FractalController : richieste
+  FractalController --> FractalModel : gestisce
+  FractalController --> FractalRenderer : coordina
+
+  FractalModel --> FractalCalculator : seleziona
+  FractalModel --> ColorPalette : seleziona
+
+  FractalRenderer ..> FractalCalculator : utilizza
+  FractalRenderer ..> ColorPalette : utilizza

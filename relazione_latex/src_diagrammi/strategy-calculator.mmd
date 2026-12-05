@@ -1,0 +1,24 @@
+classDiagram
+  direction TB
+
+  class FractalCalculator {
+    <<interface>>
+    +calculate(real, imaginary, maxIterations) int
+  }
+
+  class MandelbrotCalculator {
+    +calculate(real, imaginary, maxIterations) int
+  }
+
+  class JuliaCalculator {
+    +calculate(real, imaginary, maxIterations) int
+  }
+
+  class FractalRenderer {
+    +render(...) int[]
+  }
+
+  FractalCalculator <|.. MandelbrotCalculator
+  FractalCalculator <|.. JuliaCalculator
+
+  FractalRenderer ..> FractalCalculator : utilizza

@@ -1,0 +1,26 @@
+classDiagram
+  direction LR
+
+  class JFXFractalAppGUI {
+    +configureNavigation(...)
+  }
+
+  class FractalController {
+    +pan(deltaX, deltaY)
+    +zoom(factor)
+    +resetNavigation()
+    +resizeVisualization(width, height)
+  }
+
+  class FractalModel {
+    +getCenterX() double
+    +getCenterY() double
+    +getScale() double
+    +setCenter(x, y)
+    +setScale(scale)
+    +setResolutionAndScale(...)
+    +resetNavigation()
+  }
+
+  JFXFractalAppGUI --> FractalController : richiede
+  FractalController --> FractalModel : aggiorna

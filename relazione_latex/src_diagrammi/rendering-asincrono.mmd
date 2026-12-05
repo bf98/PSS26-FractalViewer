@@ -1,0 +1,30 @@
+sequenceDiagram
+  autonumber
+
+  actor Utente
+  participant View as JFXFractalAppGUI
+  participant Controller as FractalController
+  participant Model as FractalModel
+  participant Worker as Executor
+  participant Renderer as FractalRenderer
+
+  Utente->>View: Modifica visualizzazione
+  View->>Controller: Aggiorna parametri
+  Controller->>Model: Modifica stato
+
+  View->>View: Invalida richiesta precedente
+  View->>Controller: prepareRender()
+  Controller->>Model: Legge configurazione
+  Model-->>Controller: Parametri correnti
+  Controller-->>View: Operazione preparata
+
+  View->>Worker: Invia richiesta
+  Worker->>Renderer: Esegue rendering
+  Renderer-->>Worker: Pixel ARGB
+  Worker-->>View: Risultato disponibile
+
+  alt Richiesta ancora attuale
+    View->>View: Aggiorna Canvas
+  else Richiesta obsoleta
+    View->>View: Ignora risultato
+  end
