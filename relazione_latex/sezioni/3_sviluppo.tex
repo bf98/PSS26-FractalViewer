@@ -55,12 +55,12 @@ Nel file \texttt{FractalRendererTest.java}, un'espressione lambda viene utilizza
 dummy dell'interfaccia \texttt{FractalCalculator}.
 
 Permalink snippet: 
-\href{https://github.com/bf98/PSS25-FractalViewer/blob/ce78797e73f670d35fe62c147b121d2800b81847/src/test/java/it/unibo/fractalviewer/mvc/model/FractalRendererTest.java\#L17}
+\href{https://github.com/bf98/PSS26-FractalViewer/blob/ce78797e73f670d35fe62c147b121d2800b81847/src/test/java/it/unibo/fractalviewer/mvc/model/FractalRendererTest.java\#L17}
 {\texttt{FractalRendererTest.java, riga 17}}.
 
 \begin{lstlisting}[language=Java]
 private final FractalCalculator calculator = 
-				(real, imaginary, maxIterations) -> 5;
+        (real, imaginary, maxIterations) -> TEST_MAX_ITERATIONS;
 \end{lstlisting}
 
 La lambda restituisce un valore costante indipendentemente dalle coordinate ricevute. \newline
@@ -73,7 +73,7 @@ Nel file \texttt{FractalController.java} viene utilizzata l'interfaccia funziona
 un'operazione di rendering senza eseguirla immediatamente.
 
 Permalink snippet: 
-\href{https://github.com/bf98/PSS25-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/controller/FractalController.java\#L58-L80}
+\href{https://github.com/bf98/PSS26-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/controller/FractalController.java\#L58-L80}
 {\texttt{FractalController.java, righe 58--80}}.
 
 \begin{lstlisting}[language=Java]
@@ -111,7 +111,7 @@ Nel file \texttt{JFXFractalAppGUI.java} viene utilizzato un \texttt{ExecutorServ
 di rendering su un thread separato da quello dedicato all'interfaccia grafica.
 
 Permalink snippet: 
-\href{https://github.com/bf98/PSS25-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/view/JFXFractalAppGUI.java\#L103-L109}
+\href{https://github.com/bf98/PSS26-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/view/JFXFractalAppGUI.java\#L103-L109}
 {\texttt{JFXFractalAppGUI.java, righe 103--109}}.
 
 \begin{lstlisting}[language=Java]
@@ -137,7 +137,7 @@ Nel file \texttt{JFXFractalAppGUI.java} la classe generica \texttt{Task} di Java
 calcolo dell'immagine in background.
 
 Permalink snippet: 
-\href{https://github.com/bf98/PSS25-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/view/JFXFractalAppGUI.java\#L431-L448}
+\href{https://github.com/bf98/PSS26-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/view/JFXFractalAppGUI.java\#L431-L448}
 {\texttt{JFXFractalAppGUI.java, righe 431--448}}.
 
 \begin{lstlisting}[language=Java]
@@ -181,7 +181,7 @@ La rappresentazione degli elementi dell'elenco viene personalizzata attraverso i
 \texttt{setCellFactory()}.
 
 Permalink snippet: 
-\href{https://github.com/bf98/PSS25-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/view/JFXFractalAppGUI.java\#L252-L260}
+\href{https://github.com/bf98/PSS26-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/view/JFXFractalAppGUI.java\#L252-L260}
 {\texttt{JFXFractalAppGUI.java, righe 252--260}}.
 
 \begin{lstlisting}[language=Java]
@@ -209,7 +209,7 @@ Nel file \texttt{RainbowPalette.java} viene utilizzata la classe \texttt{Color} 
 una rappresentazione cromatica HSB in un valore RGB.
 
 Permalink snippet: 
-\href{https://github.com/bf98/PSS25-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/model/RainbowPalette.java\#L26-L35}
+\href{https://github.com/bf98/PSS26-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/model/RainbowPalette.java\#L26-L35}
 {\texttt{RainbowPalette.java, righe 26--35}}.
 
 \begin{lstlisting}[language=Java]
@@ -238,7 +238,7 @@ Nel file \texttt{JFXFractalAppGUI.java} vengono utilizzate le API di JavaFX e Ja
 frattale in formato PNG.
 
 Permalink snippet: 
-\href{https://github.com/bf98/PSS25-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/view/JFXFractalAppGUI.java\#L366-L383}
+\href{https://github.com/bf98/PSS26-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/view/JFXFractalAppGUI.java\#L366-L383}
 {\texttt{JFXFractalAppGUI.java, righe 366--383}}.
 
 \begin{lstlisting}[language=Java]
@@ -276,7 +276,7 @@ Nel file \texttt{JuliaCalculator.java} viene implementato il procedimento iterat
 il comportamento dei punti dell'insieme di Julia.
 
 Permalink snippet: 
-\href{https://github.com/bf98/PSS25-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/model/JuliaCalculator.java\#L79-L93}
+\href{https://github.com/bf98/PSS26-FractalViewer/blob/5c463fab67e8ccd96fcc42e253f4be755f33b4f5/src/main/java/it/unibo/fractalviewer/mvc/model/JuliaCalculator.java\#L79-L93}
 {\texttt{JuliaCalculator.java, righe 79--93}}.
 
 \begin{lstlisting}[language=Java]
